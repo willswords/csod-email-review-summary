@@ -11,6 +11,7 @@
 // @match        https://*.csod.com/*EmailEdit*.aspx*
 // @match        https://*.csod.com/LMS/Admin/NewUI/ManageTrainingEditCombined.aspx*
 // @match        https://*.csod.com/*ManageTraining*.aspx*
+// @match        https://*.csod.com/LMS/ILT/NewUI/session_create_email.aspx*
 // @homepageURL  https://github.com/willswords/csod-mp4-video-link
 // @updateURL    https://raw.githubusercontent.com/willswords/csod-email-review-summary/main/csod-email-review-summary.user.js
 // @downloadURL  https://raw.githubusercontent.com/willswords/csod-email-review-summary/main/csod-email-review-summary.user.js
